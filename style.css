@@ -200,8 +200,15 @@ footer {
 .tourist-guide {
     text-align: center;
     font-weight: bold;
+    font-size: 20px;
 }
 
 .touristh2 {
     color: #2320ec;
+}
+
+.safe-tips {
+    font-weight: bold;
+    font-size: 20px;
+    gap: 10px;
 }
